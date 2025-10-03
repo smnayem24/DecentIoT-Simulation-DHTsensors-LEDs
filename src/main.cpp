@@ -4,13 +4,13 @@
 
 // Firmware configuration: you will get this from the Overview tab in the DecentIoT WebApp after configure the decent project.
 //Follow the setup process in https://docs.decentiot.cloud
-#define MQTT_BROKER "9f5be305ec5d42c3b3e6801185bb173f.s1.eu.hivemq.cloud" 
+#define MQTT_BROKER "your-HiveMQ-mqtt-broker url" 
 #define MQTT_PORT 8883
-#define MQTT_USERNAME "Testuser123"
-#define MQTT_PASSWORD "Testuser123"
-#define PROJECT_ID "68dec9f5b41134001a6caaa0"
-#define USER_ID "68c3b91037e678f91fbb6d2b"
-#define DEVICE_ID "68deca4eb41134001a6caab3"
+#define MQTT_USERNAME "your-username"
+#define MQTT_PASSWORD "your-pass"
+#define PROJECT_ID "decent-project-id"
+#define USER_ID "decent-user-id"
+#define DEVICE_ID "decent-device-id"
 
 // WiFi credentials it's for simulation
 #define WIFI_SSID "Wokwi-GUEST"
